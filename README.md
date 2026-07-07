@@ -52,7 +52,7 @@ The repository is structured into two main directories: `/client` and `/server`.
 
 ### 1. Clone the Repository
 
-git clone [https://github.com/ALOK-K-L/CIVIC-EYE-2.0.git](https://github.com/ALOK-K-L/CIVIC-EYE-2.0.git)
+git clone https://github.com/nore-hq/grievance-management-system
 cd CIVIC-EYE-2.0
 2. Database & Backend Setup
 Create a PostgreSQL database named civic_eye. Then, open a terminal and install the server dependencies:
